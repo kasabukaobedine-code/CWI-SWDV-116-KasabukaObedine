@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Cup Café | Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Cozy Cup Café</h1>
+        
+        <button class="nav-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+            =
+        </button>
+
+        <nav id="site-nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="menu-page">
+        <h2>Our Menu</h2>
+        <p>Fresh flavors made with love.</p>
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="hot">Hot Drinks</button>
+            <button class="filter-btn" data-category="cold">Cold Drinks</button>
+            <button class="filter-btn" data-category="pastries">Pastries</button>
+            <button class="filter-btn" data-category="sandwiches">Sandwiches</button>
+        </div>
+
+        <section class="menu-grid">
+
+            <article class="menu-item" data-category="hot">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400" alt="Hot coffee">
+                <h3>Classic Coffee</h3>
+                <p>Freshly brewed rich coffee.</p>
+                <p class="price">$3.00</p>
+                <button class="order-btn" data-name="Classic Coffee" data-price="3.00">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="hot">
+                <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=400" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Espresso with steamed milk foam.</p>
+                <p class="price">$4.50</p>
+                <button class="order-btn" data-name="Cappuccino" data-price="4.50">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="hot">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400" alt="Latte">
+                <h3>Vanilla Latte</h3>
+                <p>Espresso with creamy vanilla milk.</p>
+                <p class="price">$4.75</p>
+                <button class="order-btn" data-name="Vanilla Latte" data-price="4.75">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="hot">
+                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400" alt="Hot chocolate">
+                <h3>Hot Chocolate</h3>
+                <p>Rich chocolate with warm milk.</p>
+                <p class="price">$3.75</p>
+                <button class="order-btn" data-name="Hot Chocolate" data-price="3.75">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="hot">
+                <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400" alt="Hot tea">
+                <h3>Green Tea</h3>
+                <p>Refreshing freshly brewed green tea.</p>
+                <p class="price">$3.25</p>
+                <button class="order-btn" data-name="Green Tea" data-price="3.25">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="hot">
+                <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=400" alt="Mocha coffee">
+                <h3>Mocha</h3>
+                <p>Espresso blended with chocolate.</p>
+                <p class="price">$4.75</p>
+                <button class="order-btn" data-name="Mocha" data-price="4.75">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="cold">
+                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400" alt="Iced coffee">
+                <h3>Iced Coffee</h3>
+                <p>Chilled coffee served over ice.</p>
+                <p class="price">$3.50</p>
+                <button class="order-btn" data-name="Iced Coffee" data-price="3.50">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="cold">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400" alt="Iced latte">
+                <h3>Iced Latte</h3>
+                <p>Espresso with cold creamy milk.</p>
+                <p class="price">$4.50</p>
+                <button class="order-btn" data-name="Iced Latte" data-price="4.50">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="cold">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400" alt="Iced tea">
+                <h3>Iced Tea</h3>
+                <p>Refreshing chilled tea.</p>
+                <p class="price">$3.00</p>
+                <button class="order-btn" data-name="Iced Tea" data-price="3.00">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="cold">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400" alt="Fruit smoothie">
+                <h3>Fruit Smoothie</h3>
+                <p>Fresh blended seasonal fruits.</p>
+                <p class="price">$5.00</p>
+                <button class="order-btn" data-name="Fruit Smoothie" data-price="5.00">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="cold">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=400" alt="Lemonade">
+                <h3>Lemonade</h3>
+                <p>Freshly squeezed lemonade.</p>
+                <p class="price">$3.50</p>
+                <button class="order-btn" data-name="Lemonade" data-price="3.50">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="cold">
+                <img src="https://images.unsplash.com/photo-1437418747212-8d9709afab22?w=400" alt="Cold brew">
+                <h3>Cold Brew</h3>
+                <p>Slow-steeped smooth coffee.</p>
+                <p class="price">$4.25</p>
+                <button class="order-btn" data-name="Cold Brew" data-price="4.25">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="pastries">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400" alt="Croissant">
+                <h3>Butter Croissant</h3>
+                <p>Flaky and buttery pastry.</p>
+                <p class="price">$3.00</p>
+                <button class="order-btn" data-name="Butter Croissant" data-price="3.00">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="pastries">
+                <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=400" alt="Chocolate muffin">
+                <h3>Chocolate Muffin</h3>
+                <p>Soft muffin filled with chocolate.</p>
+                <p class="price">$3.50</p>
+                <button class="order-btn" data-name="Chocolate Muffin" data-price="3.50">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="pastries">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400" alt="Fresh bread">
+                <h3>Cinnamon Roll</h3>
+                <p>Sweet cinnamon pastry with icing.</p>
+                <p class="price">$3.75</p>
+                <button class="order-btn" data-name="Cinnamon Roll" data-price="3.75">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="pastries">
+                <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=400" alt="Cupcakes">
+                <h3>Vanilla Cupcake</h3>
+                <p>Vanilla cake with creamy frosting.</p>
+                <p class="price">$3.25</p>
+                <button class="order-btn" data-name="Vanilla Cupcake" data-price="3.25">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="pastries">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400" alt="Brownie">
+                <h3>Chocolate Brownie</h3>
+                <p>Rich and fudgy chocolate brownie.</p>
+                <p class="price">$3.50</p>
+                <button class="order-btn" data-name="Chocolate Brownie" data-price="3.50">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="pastries">
+                <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=400" alt="Donut">
+                <h3>Glazed Donut</h3>
+                <p>Soft donut with sweet glaze.</p>
+                <p class="price">$2.75</p>
+                <button class="order-btn" data-name="Glazed Donut" data-price="2.75">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="sandwiches">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400" alt="Grilled cheese sandwich">
+                <h3>Grilled Cheese</h3>
+                <p>Toasted bread with melted cheese.</p>
+                <p class="price">$5.50</p>
+                <button class="order-btn" data-name="Grilled Cheese" data-price="5.50">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="sandwiches">
+                <img src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f?w=400" alt="Chicken sandwich">
+                <h3>Chicken Sandwich</h3>
+                <p>Grilled chicken with fresh vegetables.</p>
+                <p class="price">$7.50</p>
+                <button class="order-btn" data-name="Chicken Sandwich" data-price="7.50">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="sandwiches">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400" alt="Ham sandwich">
+                <h3>Ham Sandwich</h3>
+                <p>Ham, cheese, and fresh lettuce.</p>
+                <p class="price">$6.50</p>
+                <button class="order-btn" data-name="Ham Sandwich" data-price="6.50">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="sandwiches">
+                <img src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f?w=400" alt="Turkey sandwich">
+                <h3>Turkey Sandwich</h3>
+                <p>Turkey with fresh greens and cheese.</p>
+                <p class="price">$7.00</p>
+                <button class="order-btn" data-name="Turkey Sandwich" data-price="7.00">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="sandwiches">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400" alt="Veggie sandwich">
+                <h3>Veggie Sandwich</h3>
+                <p>Fresh vegetables on toasted bread.</p>
+                <p class="price">$6.00</p>
+                <button class="order-btn" data-name="Veggie Sandwich" data-price="6.00">Order</button>
+            </article>
+
+            <article class="menu-item" data-category="sandwiches">
+                <img src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f?w=400" alt="Club sandwich">
+                <h3>Club Sandwich</h3>
+                <p>Triple-layer sandwich with fresh fillings.</p>
+                <p class="price">$8.00</p>
+                <button class="order-btn" data-name="Club Sandwich" data-price="8.00">Order</button>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cozy Cup Café. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
